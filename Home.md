@@ -2,7 +2,7 @@
 
 Welcome to the Thinkful handbook! This is the central repository for how we run the company.
 
-This is a living document and relies on _you_ to improve and maintain it. Update away: because it exists as a git repo there's no danger of permanently breaking or losing anything. If you want to improve things but aren't sure how to do that, [read the GitHub Wiki Guide](https://help.github.com/articles/adding-or-editing-wiki-pages/), [the Markdown Guide](https://guides.github.com/features/mastering-markdown/), or hit up [@grae](https://thinkful-hq.slack.com/messages/D9YRB02VD) on Slack.
+This is a living document and relies on _you_ to improve and maintain it. Update away: because it exists as a git repo there's no danger of permanently breaking or losing anything. If you want to improve things but aren't sure how to do that, read the [GitHub Wiki Guide](https://help.github.com/articles/adding-or-editing-wiki-pages/), the [Markdown Guide](https://guides.github.com/features/mastering-markdown/), or hit up [@grae](https://thinkful-hq.slack.com/messages/D9YRB02VD) on Slack.
 
 ## Table of contents
 
