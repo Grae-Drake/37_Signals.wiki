@@ -38,4 +38,9 @@ Currently we have three Pods: Ed-Web, Ed-Data, and Ed-Design.
 
 | Ed-Product Manager | Instructional Designer | Product roadmap |
 |-|-|-|
-| Bhaumik Patel | Ariana Faraday | [Development Programs Workboard](https://phabricator.bloc.io/project/view/273/) |
+| Bhaumik Patel | Ariana Faraday | [Development programs workboard](https://phabricator.bloc.io/project/view/273/) |
+
+  * Members: [To Come]
+  * Slack channel: [To Come]
+  * Slack user group: [To Come]
+  * Weekly meeting log: [To Come]
