@@ -1,0 +1,1 @@
+This is the footer. Here is a [link](www.thinkful.com)
