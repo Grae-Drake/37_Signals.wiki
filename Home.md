@@ -17,7 +17,7 @@ This is a living document and relies on _you_ to improve and maintain it. Update
     * Growth pod
     * Platform pod
     * Infra/Data pod
-  * Ed-Product / Programs
+  * [Ed-Product / Programs](Ed-Product)
     * Ed-Web pod
     * Ed-Data pod
     * Ed-Design pod
