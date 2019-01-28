@@ -45,3 +45,29 @@ Currently we have three Pods: Ed-Web, Ed-Data, and Ed-Design.
   * Slack user group: [To Come]
   * Weekly meeting log: [To Come]
   * Agile framework: [scrum || kanban]
+
+
+### Ed-Design Pod
+
+| Ed-Product Manager | Instructional Designer | Product roadmap |
+|-|-|-|
+| Terry Million | TBD | [Workboard](https://phabricator.bloc.io/project/view/276/) |
+
+  * Members: [To Come]
+  * Slack channel: [To Come]
+  * Slack user group: [To Come]
+  * Weekly meeting log: [To Come]
+  * Agile framework: [scrum || kanban]
+
+
+### Ed-Data Pod
+
+| Ed-Product Manager | Instructional Designer | Product roadmap |
+|-|-|-|
+| Matt Shull | Ben White | [Workboard](https://phabricator.bloc.io/project/view/280/) |
+
+  * Members: [To Come]
+  * Slack channel: [To Come]
+  * Slack user group: [To Come]
+  * Weekly meeting log: [To Come]
+  * Agile framework: [scrum || kanban]
