@@ -1,6 +1,6 @@
 ## Table of contents
 
-  * General
+  * [General](/wiki)
   * People ops
     * Onboarding
     * Benefits
