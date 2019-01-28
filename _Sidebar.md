@@ -1,6 +1,6 @@
 ## Table of contents
 
-  * [General](/wiki)
+  * General
   * People ops
     * Onboarding
     * Benefits
@@ -11,7 +11,7 @@
     * Growth pod
     * Platform pod
     * Infra/Data pod
-  * Ed-Product / Programs
+  * [Ed-Product / Programs](Ed-Product)
     * Ed-Web pod
     * Ed-Data pod
     * Ed-Design pod
