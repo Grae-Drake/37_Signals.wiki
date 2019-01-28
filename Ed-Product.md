@@ -44,3 +44,4 @@ Currently we have three Pods: Ed-Web, Ed-Data, and Ed-Design.
   * Slack channel: [To Come]
   * Slack user group: [To Come]
   * Weekly meeting log: [To Come]
+  * Agile framework: [scrum || kanban]
