@@ -25,3 +25,17 @@ Each of our products exists to solve an acute problem for a clearly defined targ
 Each product is owned by a Ed-Product Manager. For example, Bhaumik Patel owns our web dev programs. Ed-Product Managers may own multiple products. For example, Matt Shull owns the _Data Science Flex_ and _Data Analytics Flex_ programs. Ed-Product Managers are responsible for the success of their products in the market and for their products successfully delivering the outcomes they promise. For example, Terry Million is responsible for the gross revenue of _Product Design Flex_ and _Designer Track_, for their satisfaction metrics, and for their outcome metrics like retention, graduation, and hired rates.
 
 Our products are only successful when they deliver on their promise, so we stand behind each of our products with an aggressive tuition reimbursement guarantee.
+
+## Pods and collaboration
+
+The Ed-Product team is organized into "Pods", or cross-functional agile teams, responsible for advancing program roadmaps. We think of each Pod as its own startup embedded within the Thinkful company, where the Ed-Product Manager and Instructional Designer act as founders and servant-leaders for the Pod. Each Pod maintains a product backlog ([on Phabricator](https://phabricator.bloc.io)) and includes members from across the organization. We strive for each Pod to be autonomous and highly aligned with other Pods and Thinkful as a whole. Pod membership is dynamic, with members coming and going depending on each Pod's needs.
+
+We try to minimize each Pod's dependency on external resources, but there are a lot of external dependencies we just _can't_ get away from. For example: paid marketing campaigns, new program landing pages, and similar needs come up. When they do we collaborate cross-functionally with the right stakeholders to accomplish our goals. In cross-functional collaboration Ed-Product isn't anyone's manager, but we _are_ responsible for achieving these goals, and so it is our responsibility to lead cross-functional efforts and aggressively remove obstacles.
+
+Currently we have three Pods: Ed-Web, Ed-Data, and Ed-Design.
+
+### Ed-Web Pod
+
+| Ed-Product Manager | Instructional Designer | Product Roadmap                |
+|--------------------|------------------------|--------------------------------|
+| Bhaumik Patel      | Ariana Faraday         | Development Programs Workboard |
